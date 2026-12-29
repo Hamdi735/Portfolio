@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accueil | Portfolio – Étudiant GI, IIT</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="top">
+      <a class="logo" href="index.html">Mon <span>Portfolio</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Accueil</a></li>
+          <li><a href="pages/parcours.html">Parcours</a></li>
+          <li><a href="pages/competences.html">Compétences</a></li>
+          <li><a href="pages/stages.html">Stages</a></li>
+          <li><a href="pages/manifestations.html">Manifestations</a></li>
+          <li><a href="pages/matieres.html">Matières</a></li>
+          <li><a href="pages/passions.html">Passions</a></li>
+          <li><a href="pages/quizz.html">Quizz</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
+          <li><a href="pages/temoignage.html">Témoignage</a></li>
+        </ul>
+      </nav>
+  </header>
+
+  <div class="page">
+    <section class="hero">
+      <article>
+        <p>Bienvenue sur mon site personnel</p>
+        <h1 id="titre-site">Hamdi Jerbi</h1>
+        <p>Étudiant en 1ère année Génie Informatique à l'Institut International de Technologie (IIT).</p>
+        <p>
+          Passionné par le développement logiciel, l'analyse de données et l'intelligence artificielle,
+          j'ai réalisé plusieurs projets web et IA (ERP, application MERN, système de questions-réponses
+          juridiques avec RAG). Ce site présente mon parcours, mes compétences, mes stages et mes projets.
+        </p>
+        <div>
+          <a class="btn" href="pages/parcours.html">Découvrir mon parcours</a>
+          <a class="btn" href="pages/contact.html">Me contacter</a>
+        </div>
+
+        <ul class="social">
+          <li><a href="https://github.com/Hamdi735" target="_blank">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/hamdi-jerbi-20b0372ba/" target="_blank">LinkedIn</a></li>
+          <li><a href="mailto:hamdijerbi73@gmail.com">Email</a></li>
+        </ul>
+      </article>
+
+      
+        <img src="images/hamdi.jpeg" alt="Photo de profil de l'étudiant" width="260" height="260">
+      
+    </section>
+
+    <div class="colonnes">
+      <section>
+        <h2 id="titre-apercu">Aperçu du site</h2>
+        <div class="ligne">
+          <article class="card">
+            <h3>Parcours académique</h3>
+            <p>Mes diplômes et mon cursus avant l'IIT.</p>
+            <a href="pages/parcours.html">Voir la page</a>
+          </article>
+          <article class="card">
+            <h3>Compétences</h3>
+            <p>Langages, outils, frameworks et méthodes que je maîtrise.</p>
+            <a href="pages/competences.html">Voir la page</a>
+          </article>
+          <article class="card">
+            <h3>Stages &amp; expériences</h3>
+            <p>Lieux, durées et objectifs de mes expériences professionnelles.</p>
+            <a href="pages/stages.html">Voir la page</a>
+          </article>
+        </div>
+        <div class="ligne">
+          <article class="card">
+            <h3>Manifestations</h3>
+            <p>Événements scientifiques et journées de formation suivis.</p>
+            <a href="pages/manifestations.html">Voir la page</a>
+          </article>
+          <article class="card">
+            <h3>Matières &amp; projets</h3>
+            <p>Les cours étudiés, mes TP et mini-projets.</p>
+            <a href="pages/matieres.html">Voir la page</a>
+          </article>
+          <article class="card">
+            <h3>Passions &amp; qualités</h3>
+            <p>Sports, loisirs et ce qui me définit.</p>
+            <a href="pages/passions.html">Voir la page</a>
+          </article>
+        </div>
+        <div class="ligne">
+          <article class="card">
+            <h3>Quizz</h3>
+            <p>Testez vos connaissances en 12 questions.</p>
+            <a href="pages/quizz.html">Jouer</a>
+          </article>
+          <article class="card">
+            <h3>Contact &amp; témoignage</h3>
+            <p>Écrivez-moi ou lisez mon avis sur l'IIT.</p>
+            <a href="pages/contact.html">Me contacter</a>
+          </article>
+        </div>
+      </section>
+
+      <aside class="card">
+        <h2 id="titre-enbref">En bref</h2>
+        <div class="table-wrap">
+          <table>
+            <tbody>
+              <tr><th>Formation</th><td>Génie Informatique</td></tr>
+              <tr><th>Niveau</th><td>1ère année</td></tr>
+              <tr><th>École</th><td>IIT</td></tr>
+              <tr><th>Année</th><td>2026-2027</td></tr>
+              <tr><th>Langues</th><td>Arabe, anglais, français</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Centres d'intérêt</h3>
+        <ul>
+          <li>Développement web full stack</li>
+          <li>Data Analysis &amp; Big Data</li>
+          <li>Intelligence artificielle</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
+  <footer>
+    <input type="button" class="btn" value="Mode clair" onclick="modeClair()">
+    <input type="button" class="btn" value="Mode sombre" onclick="modeSombre()">
+    <p>2026 Hamdi Jerbi – 1ère année GI, IIT </p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

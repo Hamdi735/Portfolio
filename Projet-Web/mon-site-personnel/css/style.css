@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff4d6;
+  color: black;
+}
+.page { padding: 20px; }
+img, video { max-width: 100%; height: auto; }
+
+/* menu */
+.top { background-color: white; color: black; padding: 10px; border-bottom: 3px solid black; }
+.logo { font-size: 22px; font-weight: bold; color: black; }
+nav ul { display: flex; flex-direction: row; gap: 10px; list-style-type: none; padding: 0; }
+nav a { color: black; text-decoration: none; padding: 5px; }
+nav a:hover, nav .active { background-color: #ffd23f; }
+
+/* cartes côte à côte */
+.ligne, .hero, .colonnes { display: flex; gap: 20px; }
+.ligne { margin-bottom: 20px; }
+.card { flex: 1; }
+.colonnes section, .hero article { flex: 2; }
+.colonnes aside { flex: 1; }
+.card, form, fieldset, table {
+  background-color: white;
+  color: black;
+  border: 2px solid black;
+  padding: 15px;
+}
+fieldset { margin-bottom: 15px; }
+.social { display: flex; gap: 20px; list-style-type: none; padding: 0; }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid black; padding: 8px; }
+th { background-color: #ffd23f; }
+
+.btn { background-color: #ffd23f; color: black; border: 2px solid black; padding: 8px 15px; }
+.btn:hover { background-color: #ff6b9d; }
+
+footer { text-align: center; padding: 15px; }
+
+/* petits écrans */
+@media only screen and (max-width: 800px) {
+  nav ul, .ligne, .hero, .colonnes { flex-direction: column; }
+}
